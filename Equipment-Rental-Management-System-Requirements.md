@@ -858,5 +858,3 @@ The most significant outstanding items before detailed design and implementation
 6. Remaining administrative capabilities (user/role/vendor management, dashboards)
 
 ---
-
-*End of Document*
